@@ -1,4 +1,4 @@
-LibreNMS Handler was developed using [PyCharm](https://www.jetbrains.com/pycharm/) as an IDE.
+LibreNMS Handler was developed using [PyCharm](https://www.jetbrains.com/pycharm/) as an Integrated Development Environment (IDE).
 As the project was developed with publishing to [PyPI](https://pypi.org/) in mind, the file structure may not be as familiar as people are used to.
 This page intends to help developers who use PyCharm as an IDE get set up and ready for contribution.
 It will assume minimal knowledge from the user, as to include all audiences (If I assume too much somehow, let me know via an [issue](https://github.com/WhaleJ84/librenms_handler/issues) and I'll add in the additional information).
