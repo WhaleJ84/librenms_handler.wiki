@@ -40,7 +40,7 @@ Once your IDE re-indexes the files, the error should disappear.
 7. Click: `Add Configuration...` (top right)
 8. Click: `Add new run configuration...`
 9. Click: `Python`
-10. Click the **folder icon** under `Script path`
+10. Click the **folder icon** to the right-hand side of `Script path`
 11. Under your project directory, select your Python script and click `OK`
 12. Click: `OK` (bottom right)
 
